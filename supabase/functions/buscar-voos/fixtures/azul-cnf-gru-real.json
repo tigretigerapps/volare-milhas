@@ -1,0 +1,656 @@
+{
+  "Token": "AZUL|CNF-GRU-23/12/2026|1|0|0|economica|5c4393b1-517d-4b09-a5c8-423c763db9f6",
+  "Busca": {
+    "Companhias": [
+      "AZUL"
+    ],
+    "TipoBusca": 1,
+    "TipoViagem": 0,
+    "Trechos": [
+      {
+        "Origem": "CNF",
+        "Destino": "GRU",
+        "DataIda": "23/12/2026"
+      }
+    ],
+    "Classe": "economica",
+    "Adultos": 1,
+    "Criancas": 0,
+    "Bebes": 0,
+    "Chave": "XXXX",
+    "Combinar": false,
+    "SomenteMilhas": false,
+    "SomentePagante": false,
+    "RetornoBruto": false,
+    "Internacional": 0,
+    "Hash": "AZUL|CNF-GRU-23/12/2026|1|0|0|economica|5c4393b1-517d-4b09-a5c8-423c763db9f6",
+    "StartId": null,
+    "Timeout": null,
+    "PrevisaoMilhas": ""
+  },
+  "Status": {
+    "Erro": false,
+    "Sucesso": true,
+    "Alerta": []
+  },
+  "Trechos": {
+    "CNFGRU": {
+      "Origem": "CNF",
+      "Destino": "GRU",
+      "Data": "23/12/2026",
+      "Internacional": 0,
+      "Voos": [
+        {
+          "Companhia": "AZUL",
+          "Sentido": "ida",
+          "Origem": "CNF",
+          "Milhas": [
+            {
+              "Executivo": false,
+              "TipoMilhas": "Azul",
+              "Adulto": 72000,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 72000,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 0,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaResgate": 39.9,
+              "TaxaEmbarque": 35.15,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "Destino": "GRU",
+          "Embarque": "23/12/2026 21:45",
+          "Desembarque": "23/12/2026 23:05",
+          "Duracao": "01:20",
+          "Valor": [
+            {
+              "Executivo": false,
+              "TipoValor": "Azul",
+              "Adulto": 754.49,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 788.05,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            },
+            {
+              "Executivo": false,
+              "TipoValor": "Mais Azul",
+              "Adulto": 860.49,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 894.05,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 1,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "NumeroVoo": "AD4212",
+          "Conexoes": [],
+          "NumeroConexoes": 0,
+          "IdentificadorVoo": "QUQ0MjEy"
+        },
+        {
+          "Companhia": "AZUL",
+          "Sentido": "ida",
+          "Origem": "CNF",
+          "Milhas": [
+            {
+              "Executivo": false,
+              "TipoMilhas": "Azul",
+              "Adulto": 11000,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 11000,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 0,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaResgate": 39.9,
+              "TaxaEmbarque": 35.15,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "Destino": "GRU",
+          "Embarque": "23/12/2026 06:35",
+          "Desembarque": "23/12/2026 08:00",
+          "Duracao": "01:25",
+          "Valor": [
+            {
+              "Executivo": false,
+              "TipoValor": "Azul",
+              "Adulto": 268.29,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 301.85,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            },
+            {
+              "Executivo": false,
+              "TipoValor": "Mais Azul",
+              "Adulto": 403.29,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 436.85,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 1,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "NumeroVoo": "AD2824",
+          "Conexoes": [],
+          "NumeroConexoes": 0,
+          "IdentificadorVoo": "QUQyODI0"
+        },
+        {
+          "Companhia": "AZUL",
+          "Sentido": "ida",
+          "Origem": "CNF",
+          "Milhas": [
+            {
+              "Executivo": false,
+              "TipoMilhas": "Azul",
+              "Adulto": 11000,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 11000,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 0,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaResgate": 39.9,
+              "TaxaEmbarque": 35.15,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "Destino": "GRU",
+          "Embarque": "23/12/2026 07:50",
+          "Desembarque": "23/12/2026 09:10",
+          "Duracao": "01:20",
+          "Valor": [
+            {
+              "Executivo": false,
+              "TipoValor": "Azul",
+              "Adulto": 268.29,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 301.85,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            },
+            {
+              "Executivo": false,
+              "TipoValor": "Mais Azul",
+              "Adulto": 403.29,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 436.85,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 1,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "NumeroVoo": "AD2814",
+          "Conexoes": [],
+          "NumeroConexoes": 0,
+          "IdentificadorVoo": "QUQyODE0"
+        },
+        {
+          "Companhia": "AZUL",
+          "Sentido": "ida",
+          "Origem": "CNF",
+          "Milhas": [
+            {
+              "Executivo": false,
+              "TipoMilhas": "Azul",
+              "Adulto": 26000,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 26000,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 0,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaResgate": 39.9,
+              "TaxaEmbarque": 35.15,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "Destino": "GRU",
+          "Embarque": "23/12/2026 11:50",
+          "Desembarque": "23/12/2026 13:10",
+          "Duracao": "01:20",
+          "Valor": [
+            {
+              "Executivo": false,
+              "TipoValor": "Azul",
+              "Adulto": 268.29,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 301.85,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            },
+            {
+              "Executivo": false,
+              "TipoValor": "Mais Azul",
+              "Adulto": 403.29,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 436.85,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 1,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "NumeroVoo": "AD4236",
+          "Conexoes": [],
+          "NumeroConexoes": 0,
+          "IdentificadorVoo": "QUQ0MjM2"
+        },
+        {
+          "Companhia": "AZUL",
+          "Sentido": "ida",
+          "Origem": "CNF",
+          "Milhas": [
+            {
+              "Executivo": false,
+              "TipoMilhas": "Azul",
+              "Adulto": 100000,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 100000,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 0,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaResgate": 39.9,
+              "TaxaEmbarque": 35.15,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "Destino": "GRU",
+          "Embarque": "23/12/2026 18:05",
+          "Desembarque": "23/12/2026 19:25",
+          "Duracao": "01:20",
+          "Valor": [
+            {
+              "Executivo": false,
+              "TipoValor": "Azul",
+              "Adulto": 1051.49,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 1085.05,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 0,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            },
+            {
+              "Executivo": false,
+              "TipoValor": "Mais Azul",
+              "Adulto": 1190.49,
+              "Crianca": 0,
+              "Bebe": 0,
+              "TotalAdulto": 1224.05,
+              "TotalCrianca": 0,
+              "TotalBebe": 0,
+              "TaxaAdulto": 33.56,
+              "TaxaCrianca": 0,
+              "TaxaBebe": 0,
+              "TaxaEmbarque": 33.56,
+              "LimiteBagagem": {
+                "BagagemDespachada": {
+                  "15kg": null,
+                  "23kg": 1,
+                  "32kg": null
+                },
+                "BagagemMao": {
+                  "8kg": null,
+                  "10kg": 1,
+                  "12kg": null,
+                  "14kg": null,
+                  "16kg": null
+                },
+                "BagagemPessoal": {
+                  "10kg": 1
+                }
+              }
+            }
+          ],
+          "NumeroVoo": "AD2724",
+          "Conexoes": [],
+          "NumeroConexoes": 0,
+          "IdentificadorVoo": "QUQyNzI0"
+        }
+      ],
+      "Semana": {
+        "20/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ],
+        "21/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ],
+        "22/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ],
+        "23/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ],
+        "24/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ],
+        "25/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ],
+        "26/12/2026": [
+          {
+            "Valor": "",
+            "Milhas": "",
+            "Companhia": "AZUL"
+          }
+        ]
+      }
+    }
+  },
+  "Cache": {
+    "cacheMilhas": false,
+    "cachePagante": false
+  }
+}
